@@ -1,5 +1,6 @@
 package com.doj0.dto.employee.application;
 
+import java.time.LocalDate;
 import java.util.UUID;
 
 import com.doj0.domain.enums.EmploymentStatus;
@@ -21,4 +22,6 @@ public class RegisterEmployeeDto {
     private EmploymentStatus employmentStatus;
     
     private UUID departmentId;
+    
+    private LocalDate dateHired; 
 }
