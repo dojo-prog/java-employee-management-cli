@@ -1,6 +1,8 @@
 package com.doj0.dto.employee.application;
 
 
+import java.time.LocalDate;
+
 import com.doj0.domain.enums.EmploymentStatus;
 import com.doj0.domain.enums.EmploymentType;
 
@@ -18,4 +20,6 @@ public class UpdateEmployeeDto {
 
     private EmploymentType employmentType;
     private EmploymentStatus employmentStatus;   
+
+    private LocalDate dateHired;
 }
