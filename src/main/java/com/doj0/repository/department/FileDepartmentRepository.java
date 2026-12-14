@@ -167,6 +167,7 @@ public class FileDepartmentRepository
         Map<UUID, Department> departments 
             = loadDepartments();
         Department removed = departments.remove(id);
+        saveDepartments(departments);
 
         if (removed == null) {
             return false;

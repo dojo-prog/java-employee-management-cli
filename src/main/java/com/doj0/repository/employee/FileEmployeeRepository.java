@@ -201,6 +201,7 @@ public class FileEmployeeRepository
     public boolean deleteById(UUID id) {
         Map<UUID, Employee> employees = loadEmployees();
         Employee removed = employees.remove(id);
+        saveEmployees(employees);
         
         if (removed == null) {
             return false;
