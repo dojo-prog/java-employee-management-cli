@@ -23,7 +23,7 @@ public class FilterEmployeeDto {
     private UUID departmentId; 
 
     private LocalDate minHiredDate; 
-    private LocalDate mayHiredDate;
+    private LocalDate maxHiredDate;
 
     private EmployeeSortBy sortBy;
     private SortOrder sortOrder;
