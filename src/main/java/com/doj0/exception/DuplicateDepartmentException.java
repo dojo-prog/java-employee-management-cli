@@ -2,11 +2,11 @@ package com.doj0.exception;
 
 public class DuplicateDepartmentException extends RuntimeException {
 
-    DuplicateDepartmentException() {
+    public DuplicateDepartmentException() {
         super("This department already exists");
     }
 
-    DuplicateDepartmentException(String message) {
+    public DuplicateDepartmentException(String message) {
         super(message);
     }
 }
