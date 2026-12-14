@@ -1,6 +1,7 @@
 package com.doj0.mapper.input;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.format.DateTimeParseException;
 import java.util.UUID;
 
@@ -33,6 +34,20 @@ public class InputMapper {
         } catch (IllegalArgumentException | DateTimeParseException e) {
             throw new IllegalArgumentException(
                 "Invalid date format",
+                e
+            );
+        }
+    }
+
+    public LocalDateTime toLocalDateTime(String value) {
+        try {
+
+            if (value == null) return null;
+            return LocalDateTime.parse(value);
+            
+        } catch (IllegalArgumentException | DateTimeParseException e) {
+            throw new IllegalArgumentException(
+                "Invalid datetime format",
                 e
             );
         }
