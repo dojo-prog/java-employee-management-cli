@@ -26,7 +26,7 @@ public class EmployeeSpecification {
         return e -> e.getEmploymentType() == employmentType;
     }
 
-    public Predicate<Employee> belongsToEmploymentType(
+    public Predicate<Employee> belongsToEmploymentStatus(
         EmploymentStatus employmentStatus
     ) {
         return e -> e.getEmploymentStatus() == employmentStatus;
@@ -58,6 +58,10 @@ public class EmployeeSpecification {
 
     public Predicate<Employee> matchesId(UUID id) {
         return e -> e.getId().equals(id);
+    }
+
+    public Predicate<Employee> matchesEmpNumber(String empNumber) {
+        return e -> e.getEmployeeNumber().equalsIgnoreCase(empNumber);
     }
 
     public Predicate<Employee> matchesEmail(String email) {
