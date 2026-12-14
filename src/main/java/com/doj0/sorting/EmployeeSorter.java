@@ -6,12 +6,12 @@ import com.doj0.domain.model.Employee;
 
 public class EmployeeSorter {
 
-    public final Comparator<Employee> BY_NAME 
+    public static final Comparator<Employee> BY_NAME 
         = Comparator.comparing(Employee::getFirstName);
 
-    public final Comparator<Employee> BY_DATE_HIRED
+    public static final Comparator<Employee> BY_DATE_HIRED
         = Comparator.comparing(Employee::getDateHired);
 
-    public final Comparator<Employee> BY_CREATED_AT
+    public static final Comparator<Employee> BY_CREATED_AT
         = Comparator.comparing(Employee::getCreatedAt);
 }

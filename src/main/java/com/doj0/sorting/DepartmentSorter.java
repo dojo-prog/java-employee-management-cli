@@ -6,9 +6,9 @@ import com.doj0.domain.model.Department;
 
 public class DepartmentSorter {
 
-    public final Comparator<Department> BY_NAME 
+    public static final Comparator<Department> BY_NAME 
         = Comparator.comparing(Department::getName);
 
-    public final Comparator<Department> BY_CREATED_AT 
+    public static final Comparator<Department> BY_CREATED_AT 
         = Comparator.comparing(Department::getCreatedAt);
 }
