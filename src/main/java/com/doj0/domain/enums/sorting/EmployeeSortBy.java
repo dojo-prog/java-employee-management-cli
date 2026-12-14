@@ -1,6 +1,6 @@
 package com.doj0.domain.enums.sorting;
 
-public enum EmployeeSorter {
+public enum EmployeeSortBy {
     
     NAME,
     DATE_HIRED,
