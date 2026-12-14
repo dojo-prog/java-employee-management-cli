@@ -5,6 +5,8 @@ import java.util.UUID;
 
 import com.doj0.domain.enums.EmploymentStatus;
 import com.doj0.domain.enums.EmploymentType;
+import com.doj0.domain.enums.sorting.EmployeeSortBy;
+import com.doj0.domain.enums.sorting.SortOrder;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -22,4 +24,7 @@ public class FilterEmployeeDto {
 
     private LocalDate minHiredDate; 
     private LocalDate mayHiredDate;
+
+    private EmployeeSortBy sortBy;
+    private SortOrder sortOrder;
 }

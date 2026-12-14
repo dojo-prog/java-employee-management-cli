@@ -9,4 +9,7 @@ public class FilterDepartmentInputDto {
 
     private String search;
     private Boolean isActive; 
+    
+    private String sortBy; 
+    private String sortOrder;
 }

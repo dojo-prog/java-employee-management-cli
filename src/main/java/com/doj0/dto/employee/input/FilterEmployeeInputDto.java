@@ -16,4 +16,7 @@ public class FilterEmployeeInputDto {
 
     private String minHiredDate; 
     private String mayHiredDate; 
+
+    private String sortBy;
+    private String sortOrder;
 }
