@@ -46,6 +46,14 @@ public class EmployeeService {
         );
     }
 
+    public List<Employee> getEmployeesByDepartment(
+        String departmentId
+    ) {
+        return repository.findByDepartmentId(
+            inputMapper.toUuid(departmentId)
+        );
+    }
+
     public Employee getEmployeeById(String id) {
         return repository.findById(
             inputMapper.toUuid(id)
