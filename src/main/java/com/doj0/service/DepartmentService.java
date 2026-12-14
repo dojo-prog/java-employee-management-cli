@@ -120,7 +120,7 @@ public class DepartmentService {
     public void deleteDepartmentById(
         String id
     ) {
-        if (repository.deleteById(
+        if (!repository.deleteById(
             inputMapper.toUuid(id)
         )) {
             throw new DepartmentNotFoundException();

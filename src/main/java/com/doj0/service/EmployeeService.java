@@ -192,7 +192,7 @@ public class EmployeeService {
     }
 
     public void deleteEmployeeById(String id) {
-        if (repository.deleteById(
+        if (!repository.deleteById(
             inputMapper.toUuid(id)
         )) {
             throw new EmployeeNotFoundException();
