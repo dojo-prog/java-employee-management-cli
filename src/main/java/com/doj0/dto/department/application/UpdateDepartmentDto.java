@@ -7,7 +7,6 @@ import lombok.Getter;
 @AllArgsConstructor
 public class UpdateDepartmentDto {
 
-    private String departmentCode; 
     private String name; 
     private String description; 
     
