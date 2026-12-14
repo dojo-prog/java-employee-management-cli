@@ -9,16 +9,15 @@ import com.doj0.domain.model.Employee;
 import com.doj0.dto.employee.application.FilterEmployeeDto;
 import com.doj0.repository.FileRepository;
 
-public class FileEmployeeRepository 
-    implements EmployeeRepository, FileRepository<UUID, Employee> {
+public class FileEmployeeRepository
+    extends  FileRepository
+    implements EmployeeRepository {
 
-    @Override
-    public Map<UUID, Employee> loadInstances() {
+    public Map<UUID, Employee> loadEmployees() {
         return null;
     }
 
-    @Override
-    public void saveInstances(Map<UUID, Employee> instances) {
+    public void saveEmployees(Map<UUID, Employee> employees) {
         
     }     
 
@@ -71,5 +70,6 @@ public class FileEmployeeRepository
     public boolean existsByEmail(String email) {
         return false;
     }
+
 
 }

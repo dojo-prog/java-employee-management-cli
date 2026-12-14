@@ -10,15 +10,14 @@ import com.doj0.dto.department.application.FilterDepartmentDto;
 import com.doj0.repository.FileRepository;
 
 public class FileDepartmentRepository
-    implements DepartmentRepository, FileRepository<UUID, Department> {
+    extends  FileRepository
+    implements DepartmentRepository {
 
-    @Override
-    public Map<UUID, Department> loadInstances() {
+    public Map<UUID, Department> loadDepartments() {
         return null;
     }
 
-    @Override
-    public void saveInstances(Map<UUID, Department> instances) {
+    public void saveDepartments(Map<UUID, Department> departments) {
     }
 
     @Override
